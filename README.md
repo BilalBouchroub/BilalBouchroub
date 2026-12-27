@@ -1,5 +1,13 @@
 <div align="center">
 
+<a href="https://github.com/BilalBouchroub"><img src="./hero.svg?v=1" width="860" alt="Hi, I'm Bilal Bouchroub, software engineer (data, MLOps, full-stack)" /></a>
+
+</div>
+
+<br>
+
+<div align="center">
+
 <h3><code>bilal@github ~ $ ./contributions.sh --game</code></h3>
 
 <img src="./contrib-heatmap.svg?v=2" width="860" alt="GitHub contributions: a fighter jet burns the grid and leaves the name BILAL empty" />
